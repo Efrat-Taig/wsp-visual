@@ -1,0 +1,1097 @@
+{
+ "exp1-r01": {
+  "kind": "single",
+  "blocks": 4,
+  "computed": [
+   "Amove",
+   "Bdist",
+   "null",
+   "size",
+   "spectrum",
+   "where"
+  ],
+  "relied": {
+   "learned": [
+    "Amove",
+    "Bdist",
+    "cosA",
+    "null",
+    "size",
+    "spectrum",
+    "where"
+   ]
+  },
+  "vs_baseline": {
+   "learned": "superset"
+  }
+ },
+ "exp1-r02": {
+  "kind": "single",
+  "blocks": 2,
+  "computed": [
+   "Amove",
+   "Bdist",
+   "null",
+   "size",
+   "spectrum",
+   "where"
+  ],
+  "relied": {
+   "learned": [
+    "Amove",
+    "Bdist",
+    "null",
+    "size",
+    "spectrum",
+    "where"
+   ]
+  },
+  "vs_baseline": {
+   "learned": "superset"
+  }
+ },
+ "exp1-r03": {
+  "kind": "single",
+  "blocks": 2,
+  "computed": [
+   "Amove",
+   "Bdist",
+   "size",
+   "spectrum",
+   "where"
+  ],
+  "relied": {
+   "learned": [
+    "Amove",
+    "Bdist",
+    "size",
+    "spectrum",
+    "where"
+   ]
+  },
+  "vs_baseline": {
+   "learned": "superset"
+  }
+ },
+ "exp1-r04": {
+  "kind": "single",
+  "blocks": 3,
+  "computed": [
+   "Amove",
+   "Bdist",
+   "null",
+   "size",
+   "spectrum",
+   "where"
+  ],
+  "relied": {
+   "learned": [
+    "Amove",
+    "Bdist",
+    "null",
+    "size",
+    "spectrum",
+    "where"
+   ]
+  },
+  "vs_baseline": {
+   "learned": "superset"
+  }
+ },
+ "exp1-r05": {
+  "kind": "single",
+  "blocks": 2,
+  "computed": [
+   "Amove",
+   "Bdist",
+   "size",
+   "spectrum",
+   "where"
+  ],
+  "relied": {
+   "learned": [
+    "Amove",
+    "Bdist",
+    "null",
+    "size",
+    "spectrum",
+    "where"
+   ]
+  },
+  "vs_baseline": {
+   "learned": "superset"
+  }
+ },
+ "exp2-r01": {
+  "kind": "single",
+  "blocks": 2,
+  "computed": [
+   "Amove",
+   "null",
+   "size",
+   "spectrum",
+   "where"
+  ],
+  "relied": {
+   "learned": [
+    "Amove",
+    "null",
+    "size",
+    "spectrum",
+    "where"
+   ]
+  },
+  "vs_baseline": {
+   "learned": "superset"
+  }
+ },
+ "exp2-r02": {
+  "kind": "single",
+  "blocks": 2,
+  "computed": [
+   "Amove",
+   "null",
+   "size",
+   "spectrum",
+   "where"
+  ],
+  "relied": {
+   "learned": [
+    "Amove",
+    "null",
+    "size",
+    "spectrum",
+    "where"
+   ]
+  },
+  "vs_baseline": {
+   "learned": "superset"
+  }
+ },
+ "exp2-r03": {
+  "kind": "single",
+  "blocks": 3,
+  "computed": [
+   "Amove",
+   "null",
+   "size",
+   "spectrum",
+   "where"
+  ],
+  "relied": {
+   "learned": [
+    "Amove",
+    "null",
+    "size",
+    "spectrum",
+    "where"
+   ]
+  },
+  "vs_baseline": {
+   "learned": "superset"
+  }
+ },
+ "exp2-r04": {
+  "kind": "single",
+  "blocks": 2,
+  "computed": [
+   "Amove",
+   "size",
+   "spectrum",
+   "where"
+  ],
+  "relied": {
+   "learned": [
+    "Amove",
+    "null",
+    "size",
+    "spectrum",
+    "where"
+   ]
+  },
+  "vs_baseline": {
+   "learned": "superset"
+  }
+ },
+ "exp3-r01": {
+  "kind": "pair",
+  "blocks": 3,
+  "computed": [
+   "Amove",
+   "cosB",
+   "cosBA",
+   "fit",
+   "size",
+   "where"
+  ],
+  "relied": {
+   "longer": [
+    "cosA",
+    "cosB",
+    "cosBA",
+    "fit",
+    "size",
+    "where"
+   ],
+   "same_run": [
+    "cosA",
+    "cosB",
+    "cosBA",
+    "fit",
+    "size",
+    "where"
+   ],
+   "same_videos": [
+    "cosA",
+    "cosB",
+    "cosBA",
+    "fit",
+    "size",
+    "where"
+   ]
+  },
+  "flags": [
+   "longer: no labelled bullet, whole Evidence used",
+   "same_run: no labelled bullet, whole Evidence used",
+   "same_videos: no labelled bullet, whole Evidence used"
+  ],
+  "vs_baseline": {
+   "longer": "superset",
+   "same_run": "superset",
+   "same_videos": "superset"
+  }
+ },
+ "exp3-r02": {
+  "kind": "pair",
+  "blocks": 5,
+  "computed": [
+   "Amove",
+   "Bdist",
+   "cosA",
+   "cosB",
+   "cosBA",
+   "fit",
+   "size",
+   "where"
+  ],
+  "relied": {
+   "longer": [
+    "size"
+   ],
+   "same_run": [],
+   "same_videos": []
+  },
+  "vs_baseline": {
+   "longer": "same",
+   "same_run": "none found",
+   "same_videos": "none found"
+  }
+ },
+ "exp3-r03": {
+  "kind": "pair",
+  "blocks": 3,
+  "computed": [
+   "Amove",
+   "cosBA",
+   "fit",
+   "size",
+   "spectrum",
+   "where"
+  ],
+  "relied": {
+   "longer": [
+    "size"
+   ],
+   "same_run": [
+    "cosA",
+    "cosB",
+    "cosBA"
+   ],
+   "same_videos": []
+  },
+  "vs_baseline": {
+   "longer": "same",
+   "same_run": "superset",
+   "same_videos": "none found"
+  }
+ },
+ "exp3-r04": {
+  "kind": "pair",
+  "blocks": 3,
+  "computed": [
+   "Amove",
+   "cosB",
+   "cosBA",
+   "fit",
+   "size",
+   "spectrum",
+   "where"
+  ],
+  "relied": {
+   "longer": [
+    "size"
+   ],
+   "same_run": [
+    "cosA",
+    "cosB",
+    "cosBA",
+    "size"
+   ],
+   "same_videos": [
+    "fit"
+   ]
+  },
+  "vs_baseline": {
+   "longer": "same",
+   "same_run": "superset",
+   "same_videos": "different"
+  }
+ },
+ "exp5-r01": {
+  "kind": "pair",
+  "blocks": 3,
+  "computed": [
+   "Amove",
+   "cosA",
+   "cosB",
+   "cosBA",
+   "fit",
+   "size",
+   "spectrum",
+   "where"
+  ],
+  "relied": {
+   "longer": [
+    "cosA",
+    "cosB",
+    "cosBA",
+    "fit",
+    "size",
+    "spectrum",
+    "where"
+   ],
+   "same_run": [
+    "cosA",
+    "cosB",
+    "cosBA",
+    "fit",
+    "size",
+    "spectrum",
+    "where"
+   ],
+   "same_videos": []
+  },
+  "flags": [
+   "longer: no labelled bullet, whole Evidence used",
+   "same_run: no labelled bullet, whole Evidence used"
+  ],
+  "vs_baseline": {
+   "longer": "superset",
+   "same_run": "superset",
+   "same_videos": "none found"
+  }
+ },
+ "exp5-r02": {
+  "kind": "pair",
+  "blocks": 3,
+  "computed": [
+   "Amove",
+   "cosB",
+   "cosBA",
+   "size",
+   "spectrum",
+   "where"
+  ],
+  "relied": {
+   "longer": [
+    "size"
+   ],
+   "same_run": [
+    "cosA"
+   ],
+   "same_videos": [
+    "fit"
+   ]
+  },
+  "vs_baseline": {
+   "longer": "same",
+   "same_run": "different",
+   "same_videos": "different"
+  }
+ },
+ "exp5-r03": {
+  "kind": "pair",
+  "blocks": 4,
+  "computed": [
+   "Amove",
+   "Bdist",
+   "cosBA",
+   "fit",
+   "size",
+   "spectrum",
+   "where"
+  ],
+  "relied": {
+   "longer": [
+    "size"
+   ],
+   "same_run": [
+    "cosA",
+    "cosB",
+    "cosBA"
+   ],
+   "same_videos": []
+  },
+  "vs_baseline": {
+   "longer": "same",
+   "same_run": "superset",
+   "same_videos": "none found"
+  }
+ },
+ "exp5-r05": {
+  "kind": "pair",
+  "blocks": 3,
+  "computed": [
+   "Amove",
+   "Bdist",
+   "fit",
+   "size",
+   "spectrum",
+   "where"
+  ],
+  "relied": {
+   "longer": [
+    "size"
+   ],
+   "same_run": [],
+   "same_videos": []
+  },
+  "vs_baseline": {
+   "longer": "same",
+   "same_run": "none found",
+   "same_videos": "none found"
+  }
+ },
+ "exp6-r01": {
+  "kind": "pair",
+  "blocks": 2,
+  "computed": [
+   "Amove",
+   "cosB",
+   "size",
+   "spectrum",
+   "where"
+  ],
+  "relied": {
+   "longer": [
+    "Amove",
+    "size",
+    "where"
+   ],
+   "same_run": [
+    "Amove",
+    "size",
+    "where"
+   ],
+   "same_videos": [
+    "Amove",
+    "size",
+    "where"
+   ]
+  },
+  "flags": [
+   "longer: no labelled bullet, whole Evidence used",
+   "same_run: no labelled bullet, whole Evidence used",
+   "same_videos: no labelled bullet, whole Evidence used"
+  ],
+  "vs_baseline": {
+   "longer": "superset",
+   "same_run": "different",
+   "same_videos": "different"
+  }
+ },
+ "exp6-r02": {
+  "kind": "pair",
+  "blocks": 3,
+  "computed": [
+   "Amove",
+   "Bdist",
+   "cosA",
+   "cosB",
+   "cosBA",
+   "null",
+   "size",
+   "spectrum",
+   "where"
+  ],
+  "relied": {
+   "longer": [
+    "Amove",
+    "size"
+   ],
+   "same_run": [
+    "cosA",
+    "cosB",
+    "cosBA"
+   ],
+   "same_videos": [
+    "fit"
+   ]
+  },
+  "vs_baseline": {
+   "longer": "superset",
+   "same_run": "superset",
+   "same_videos": "different"
+  }
+ },
+ "exp6-r03": {
+  "kind": "pair",
+  "blocks": 3,
+  "computed": [
+   "Amove",
+   "Bdist",
+   "cosA",
+   "cosB",
+   "cosBA",
+   "fit",
+   "size",
+   "spectrum",
+   "where"
+  ],
+  "relied": {
+   "longer": [
+    "size"
+   ],
+   "same_run": [
+    "cosBA"
+   ],
+   "same_videos": [
+    "fit"
+   ]
+  },
+  "vs_baseline": {
+   "longer": "same",
+   "same_run": "same",
+   "same_videos": "different"
+  }
+ },
+ "exp6-r04": {
+  "kind": "pair",
+  "blocks": 3,
+  "computed": [
+   "Amove",
+   "cosA",
+   "cosB",
+   "cosBA",
+   "fit",
+   "size",
+   "spectrum"
+  ],
+  "relied": {
+   "longer": [
+    "size"
+   ],
+   "same_run": [
+    "cosBA"
+   ],
+   "same_videos": []
+  },
+  "vs_baseline": {
+   "longer": "same",
+   "same_run": "same",
+   "same_videos": "none found"
+  }
+ },
+ "exp4-r01": {
+  "kind": "pair",
+  "blocks": 3,
+  "computed": [
+   "Amove",
+   "cosA",
+   "cosB",
+   "fit",
+   "size",
+   "spectrum",
+   "where"
+  ],
+  "relied": {
+   "longer": [
+    "size"
+   ],
+   "same_run": [
+    "cosA"
+   ],
+   "same_videos": []
+  },
+  "vs_baseline": {
+   "longer": "same",
+   "same_run": "different",
+   "same_videos": "none found"
+  }
+ },
+ "exp4-r02": {
+  "kind": "pair",
+  "blocks": 4,
+  "computed": [
+   "Amove",
+   "cosBA",
+   "fit",
+   "size",
+   "spectrum",
+   "where"
+  ],
+  "relied": {
+   "longer": [
+    "size"
+   ],
+   "same_run": [
+    "cosA",
+    "cosB",
+    "cosBA",
+    "fit",
+    "size"
+   ],
+   "same_videos": [
+    "cosBA",
+    "where"
+   ]
+  },
+  "vs_baseline": {
+   "longer": "same",
+   "same_run": "superset",
+   "same_videos": "superset"
+  }
+ },
+ "exp4-r03": {
+  "kind": "pair",
+  "blocks": 5,
+  "computed": [
+   "Amove",
+   "Bdist",
+   "cosA",
+   "cosB",
+   "cosBA",
+   "fit",
+   "size",
+   "spectrum",
+   "where"
+  ],
+  "relied": {
+   "longer": [
+    "size"
+   ],
+   "same_run": [
+    "cosA",
+    "cosB",
+    "cosBA",
+    "fit",
+    "spectrum"
+   ],
+   "same_videos": [
+    "cosBA",
+    "where"
+   ]
+  },
+  "vs_baseline": {
+   "longer": "same",
+   "same_run": "superset",
+   "same_videos": "superset"
+  }
+ },
+ "exp4-r04": {
+  "kind": "pair",
+  "blocks": 5,
+  "computed": [
+   "Amove",
+   "Bdist",
+   "cosB",
+   "fit",
+   "size",
+   "spectrum",
+   "where"
+  ],
+  "relied": {
+   "longer": [
+    "size"
+   ],
+   "same_run": [
+    "cosA",
+    "cosB",
+    "cosBA",
+    "fit",
+    "spectrum"
+   ],
+   "same_videos": [
+    "cosBA",
+    "where"
+   ]
+  },
+  "vs_baseline": {
+   "longer": "same",
+   "same_run": "superset",
+   "same_videos": "superset"
+  }
+ },
+ "exp7-r01": {
+  "kind": "pair",
+  "blocks": 4,
+  "computed": [
+   "Amove",
+   "cosA",
+   "cosB",
+   "cosBA",
+   "fit",
+   "size",
+   "spectrum",
+   "where"
+  ],
+  "relied": {
+   "longer": [
+    "Amove",
+    "size"
+   ],
+   "same_run": [
+    "cosB",
+    "cosBA"
+   ],
+   "same_videos": [
+    "cosBA",
+    "fit",
+    "where"
+   ]
+  },
+  "vs_baseline": {
+   "longer": "superset",
+   "same_run": "superset",
+   "same_videos": "superset"
+  }
+ },
+ "exp7-r02": {
+  "kind": "pair",
+  "blocks": 4,
+  "computed": [
+   "Amove",
+   "Bdist",
+   "cosA",
+   "cosB",
+   "cosBA",
+   "fit",
+   "size",
+   "spectrum",
+   "where"
+  ],
+  "relied": {
+   "longer": [
+    "Amove",
+    "size"
+   ],
+   "same_run": [
+    "cosA",
+    "cosB",
+    "cosBA"
+   ],
+   "same_videos": [
+    "fit",
+    "where"
+   ]
+  },
+  "vs_baseline": {
+   "longer": "superset",
+   "same_run": "superset",
+   "same_videos": "different"
+  }
+ },
+ "exp7-r03": {
+  "kind": "pair",
+  "blocks": 2,
+  "computed": [
+   "Amove",
+   "cosA",
+   "cosB",
+   "cosBA",
+   "fit",
+   "size",
+   "where"
+  ],
+  "relied": {
+   "longer": [
+    "size"
+   ],
+   "same_run": [
+    "cosA",
+    "cosB",
+    "cosBA",
+    "fit",
+    "size"
+   ],
+   "same_videos": [
+    "cosBA",
+    "where"
+   ]
+  },
+  "vs_baseline": {
+   "longer": "same",
+   "same_run": "superset",
+   "same_videos": "superset"
+  }
+ },
+ "exp7-r04": {
+  "kind": "pair",
+  "blocks": 3,
+  "computed": [
+   "Amove",
+   "cosA",
+   "cosB",
+   "cosBA",
+   "null",
+   "size",
+   "spectrum",
+   "where"
+  ],
+  "relied": {
+   "longer": [
+    "size"
+   ],
+   "same_run": [
+    "cosA",
+    "cosB",
+    "cosBA",
+    "null"
+   ],
+   "same_videos": [
+    "cosBA",
+    "where"
+   ]
+  },
+  "vs_baseline": {
+   "longer": "same",
+   "same_run": "superset",
+   "same_videos": "superset"
+  }
+ },
+ "exp7-r05": {
+  "kind": "pair",
+  "blocks": 4,
+  "computed": [
+   "Amove",
+   "cosA",
+   "cosB",
+   "cosBA",
+   "fit",
+   "size",
+   "spectrum",
+   "where"
+  ],
+  "relied": {
+   "longer": [
+    "Amove",
+    "size"
+   ],
+   "same_run": [
+    "cosBA",
+    "size"
+   ],
+   "same_videos": [
+    "cosBA",
+    "where"
+   ]
+  },
+  "vs_baseline": {
+   "longer": "superset",
+   "same_run": "superset",
+   "same_videos": "superset"
+  }
+ },
+ "exp7-r06": {
+  "kind": "pair",
+  "blocks": 3,
+  "computed": [
+   "Amove",
+   "cosA",
+   "cosB",
+   "cosBA",
+   "fit",
+   "size",
+   "spectrum",
+   "where"
+  ],
+  "relied": {
+   "longer": [
+    "Amove",
+    "size"
+   ],
+   "same_run": [
+    "cosA",
+    "cosB",
+    "cosBA",
+    "fit"
+   ],
+   "same_videos": [
+    "cosBA",
+    "where"
+   ]
+  },
+  "vs_baseline": {
+   "longer": "superset",
+   "same_run": "superset",
+   "same_videos": "superset"
+  }
+ },
+ "exp7-r07": {
+  "kind": "pair",
+  "blocks": 2,
+  "computed": [
+   "Amove",
+   "cosA",
+   "cosB",
+   "cosBA",
+   "size",
+   "where"
+  ],
+  "relied": {
+   "longer": [
+    "size"
+   ],
+   "same_run": [
+    "cosBA",
+    "size"
+   ],
+   "same_videos": [
+    "cosBA",
+    "where"
+   ]
+  },
+  "vs_baseline": {
+   "longer": "same",
+   "same_run": "superset",
+   "same_videos": "superset"
+  }
+ },
+ "exp7-r08": {
+  "kind": "pair",
+  "blocks": 3,
+  "computed": [
+   "cosA",
+   "cosB",
+   "size",
+   "spectrum",
+   "where"
+  ],
+  "relied": {
+   "longer": [
+    "cosB",
+    "cosBA",
+    "size",
+    "spectrum",
+    "where"
+   ],
+   "same_run": [
+    "cosB",
+    "cosBA",
+    "size"
+   ],
+   "same_videos": [
+    "where"
+   ]
+  },
+  "flags": [
+   "longer: no labelled bullet, whole Evidence used"
+  ],
+  "vs_baseline": {
+   "longer": "superset",
+   "same_run": "superset",
+   "same_videos": "different"
+  }
+ },
+ "cont-r01": {
+  "kind": "content",
+  "blocks": 3,
+  "computed": [
+   "Amove",
+   "Bdist",
+   "null",
+   "size",
+   "spectrum",
+   "where",
+   "words"
+  ],
+  "relied": {
+   "content": [
+    "Amove",
+    "Bdist",
+    "cosA",
+    "null",
+    "size",
+    "where",
+    "words"
+   ]
+  },
+  "vs_baseline": {
+   "content": "superset"
+  }
+ },
+ "cont-r03": {
+  "kind": "content",
+  "blocks": 9,
+  "computed": [
+   "fit",
+   "size",
+   "spectrum",
+   "where",
+   "words"
+  ],
+  "relied": {
+   "content": [
+    "size",
+    "words"
+   ]
+  },
+  "vs_baseline": {
+   "content": "superset"
+  }
+ },
+ "cont-r04": {
+  "kind": "content",
+  "blocks": 12,
+  "computed": [
+   "null",
+   "size",
+   "spectrum",
+   "where",
+   "words"
+  ],
+  "relied": {
+   "content": [
+    "size",
+    "where",
+    "words"
+   ]
+  },
+  "vs_baseline": {
+   "content": "superset"
+  }
+ },
+ "cont-r05": {
+  "kind": "content",
+  "blocks": 4,
+  "computed": [
+   "Amove",
+   "null",
+   "size",
+   "spectrum",
+   "where",
+   "words"
+  ],
+  "relied": {
+   "content": [
+    "Amove",
+    "size",
+    "where",
+    "words"
+   ]
+  },
+  "vs_baseline": {
+   "content": "superset"
+  }
+ }
+}

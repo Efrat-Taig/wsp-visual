@@ -1,0 +1,27 @@
+{
+ "healthy": {
+  "S": 120.05449121173686,
+  "top": 0.6887620500444929,
+  "verdict": "healthy"
+ },
+ "burned": {
+  "S": 849.0720648228767,
+  "top": 0.6231387496561476,
+  "verdict": "learning rate too high"
+ },
+ "bug": {
+  "S": 145.84250769824396,
+  "top": 0.8685772615794696,
+  "verdict": "healthy"
+ },
+ "noclass": {
+  "S": 33.54115719296596,
+  "top": 0.6631774736742,
+  "verdict": "stopped early"
+ },
+ "noise": {
+  "S": 132.59080909190828,
+  "top": 0.07903931966470235,
+  "verdict": "not trained"
+ }
+}

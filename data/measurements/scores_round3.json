@@ -1,0 +1,128 @@
+{
+ "exp7-r01": {
+  "status": "COMPLETE",
+  "truth": {
+   "Longer": "X",
+   "Factor": 1.667,
+   "Same run": "no",
+   "Same videos": "no"
+  },
+  "Longer": "X",
+  "Longer_score": "right",
+  "Factor": "approximately 1.3",
+  "Factor_score": "within 1.5x",
+  "Same run": "no",
+  "Same run_score": "right",
+  "Same videos": "no",
+  "Same videos_score": "right",
+  "Confidence": "50%"
+ },
+ "exp7-r02": {
+  "status": "COMPLETE",
+  "truth": {
+   "Longer": "Y",
+   "Factor": 1.667,
+   "Same run": "no",
+   "Same videos": "no"
+  },
+  "Longer": "Y",
+  "Longer_score": "right",
+  "Factor": "approximately 1.3",
+  "Factor_score": "within 1.5x",
+  "Same run": "no",
+  "Same run_score": "right",
+  "Same videos": "no",
+  "Same videos_score": "right",
+  "Confidence": "40%"
+ },
+ "exp7-r03": {
+  "status": "COMPLETE",
+  "truth": {
+   "Longer": "X",
+   "Factor": 1.667,
+   "Same run": "no",
+   "Same videos": "no"
+  },
+  "Longer": "same",
+  "Longer_score": "wrong",
+  "Factor": "1",
+  "Factor_score": "within 2x",
+  "Same run": "no",
+  "Same run_score": "right",
+  "Same videos": "no",
+  "Same videos_score": "right",
+  "Confidence": "55%"
+ },
+ "exp7-r04": {
+  "status": "COMPLETE",
+  "truth": {
+   "Longer": "Y",
+   "Factor": 1.667,
+   "Same run": "no",
+   "Same videos": "no"
+  },
+  "Longer": "same",
+  "Longer_score": "wrong",
+  "Factor": "1",
+  "Factor_score": "within 2x",
+  "Same run": "no",
+  "Same run_score": "right",
+  "Same videos": "no",
+  "Same videos_score": "right",
+  "Confidence": "55%"
+ },
+ "exp5-r05": {
+  "status": "COMPLETE",
+  "truth": {
+   "Longer": "Y",
+   "Factor": 1.667,
+   "Same run": "yes",
+   "Same videos": "yes"
+  },
+  "Longer": "Y",
+  "Longer_score": "right",
+  "Factor": "approximately 1.2",
+  "Factor_score": "within 1.5x",
+  "Same run": "yes",
+  "Same run_score": "right",
+  "Same videos": "yes",
+  "Same videos_score": "right",
+  "Confidence": "55%"
+ },
+ "exp6-r04": {
+  "status": "COMPLETE",
+  "truth": {
+   "Longer": "Y",
+   "Factor": 5.0,
+   "Same run": "yes",
+   "Same videos": "yes"
+  },
+  "Longer": "Y",
+  "Longer_score": "right",
+  "Factor": "approximately 2",
+  "Factor_score": "wrong",
+  "Same run": "yes",
+  "Same run_score": "right",
+  "Same videos": "yes",
+  "Same videos_score": "right",
+  "Confidence": "60%"
+ },
+ "exp4-r04": {
+  "status": "COMPLETE",
+  "truth": {
+   "Longer": "same",
+   "Factor": 1.0,
+   "Same run": "no",
+   "Same videos": "no"
+  },
+  "Longer": "same",
+  "Longer_score": "right",
+  "Factor": "1",
+  "Factor_score": "within 1.5x",
+  "Same run": "no",
+  "Same run_score": "right",
+  "Same videos": "no",
+  "Same videos_score": "right",
+  "Confidence": "30%"
+ }
+}

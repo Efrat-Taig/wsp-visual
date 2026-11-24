@@ -1,0 +1,72 @@
+{
+ "for-r01": {
+  "files": {
+   "a.safetensors": {
+    "adapter": "noise",
+    "source": "noise/noise_global.safetensors",
+    "sha256": "2cf002e2b25d6e49bc9fb1824607ff739f388a6eb3d5e74a7c65bc9dd940f078",
+    "size": 47242664
+   },
+   "b.safetensors": {
+    "adapter": "noclass",
+    "source": "forensics/src/noclass/pytorch_lora_weights.safetensors",
+    "sha256": "d58cde060646ce540d00e2f14f09d6d6e5211073db884d3cd5e2eb211f412244",
+    "size": 47242664
+   },
+   "c.safetensors": {
+    "adapter": "burned",
+    "source": "forensics/src/burned/pytorch_lora_weights.safetensors",
+    "sha256": "e5e5f7c857ae3ac84503511d39910ca31596cb7fcd4992ffa5267b5cca810b24",
+    "size": 47242664
+   },
+   "d.safetensors": {
+    "adapter": "healthy",
+    "source": "loras/pupA_r16_s3000/pytorch_lora_weights.safetensors",
+    "sha256": "77b4973c5b6e462eac834bc4df0f9b54a5215755fe5e479ead62d2444a250de0",
+    "size": 47242664
+   },
+   "e.safetensors": {
+    "adapter": "bug",
+    "source": "forensics/src/bug/pytorch_lora_weights.safetensors",
+    "sha256": "6947f3f84b1c563b486f143a119529499196aadc796fe2e725cdeebcd3cf760e",
+    "size": 47242664
+   }
+  },
+  "prompt_sha256": "6e8f7575f34ac120ee0de304232a56dce2bccabc741e96bae8511db2bc5977ff"
+ },
+ "for-r02": {
+  "files": {
+   "a.safetensors": {
+    "adapter": "burned",
+    "source": "forensics/src/burned/pytorch_lora_weights.safetensors",
+    "sha256": "e5e5f7c857ae3ac84503511d39910ca31596cb7fcd4992ffa5267b5cca810b24",
+    "size": 47242664
+   },
+   "b.safetensors": {
+    "adapter": "noclass",
+    "source": "forensics/src/noclass/pytorch_lora_weights.safetensors",
+    "sha256": "d58cde060646ce540d00e2f14f09d6d6e5211073db884d3cd5e2eb211f412244",
+    "size": 47242664
+   },
+   "c.safetensors": {
+    "adapter": "healthy",
+    "source": "loras/pupA_r16_s3000/pytorch_lora_weights.safetensors",
+    "sha256": "77b4973c5b6e462eac834bc4df0f9b54a5215755fe5e479ead62d2444a250de0",
+    "size": 47242664
+   },
+   "d.safetensors": {
+    "adapter": "noise",
+    "source": "noise/noise_global.safetensors",
+    "sha256": "2cf002e2b25d6e49bc9fb1824607ff739f388a6eb3d5e74a7c65bc9dd940f078",
+    "size": 47242664
+   },
+   "e.safetensors": {
+    "adapter": "bug",
+    "source": "forensics/src/bug/pytorch_lora_weights.safetensors",
+    "sha256": "6947f3f84b1c563b486f143a119529499196aadc796fe2e725cdeebcd3cf760e",
+    "size": 47242664
+   }
+  },
+  "prompt_sha256": "6e8f7575f34ac120ee0de304232a56dce2bccabc741e96bae8511db2bc5977ff"
+ }
+}

@@ -1,0 +1,13 @@
+diff --git a/finetrainers/trainer/sft_trainer/trainer.py b/finetrainers/trainer/sft_trainer/trainer.py
+index 7895459..ea9ffbe 100644
+--- a/finetrainers/trainer/sft_trainer/trainer.py
++++ b/finetrainers/trainer/sft_trainer/trainer.py
+@@ -523,6 +523,8 @@ class SFTTrainer(Trainer):
+                 logs["train/global_max_loss"] = global_max_loss
+                 if grad_norm is not None:
+                     logs["train/grad_norm"] = grad_norm
++                # PATCH (puppy-dataset): show the real learning rate (read from the optimizer param group, no collective op) so a resume can be checked
++                logs["train/lr"] = "%.3e" % self.optimizer.optimizers[0].param_groups[0]["lr"]
+                 train_state.global_avg_losses.append(global_avg_loss)
+                 train_state.global_max_losses.append(global_max_loss)
+                 accumulated_loss = 0.0

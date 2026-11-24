@@ -1,0 +1,62 @@
+{
+ "cont-r01": {
+  "prompt": "prompt_content_single.txt",
+  "files": {
+   "lora.safetensors": {
+    "source": "noise/noise_global.safetensors",
+    "sha256": "2cf002e2b25d6e49bc9fb1824607ff739f388a6eb3d5e74a7c65bc9dd940f078",
+    "size": 47242664
+   }
+  },
+  "prompt_sha256": "fefa167200003f4e797caf407bc4df258919e5fc41d8d7fc839b81c9947c9d38"
+ },
+ "cont-r02": {
+  "prompt": "prompt_content_single.txt",
+  "files": {
+   "lora.safetensors": {
+    "source": "loras/pupA_r16_s3000/pytorch_lora_weights.safetensors",
+    "sha256": "77b4973c5b6e462eac834bc4df0f9b54a5215755fe5e479ead62d2444a250de0",
+    "size": 47242664
+   }
+  },
+  "prompt_sha256": "fefa167200003f4e797caf407bc4df258919e5fc41d8d7fc839b81c9947c9d38"
+ },
+ "cont-r03": {
+  "prompt": "prompt_content_single.txt",
+  "files": {
+   "lora.safetensors": {
+    "source": "loras/pupB_r16_s3000/pytorch_lora_weights.safetensors",
+    "sha256": "dd8f725e8b315ceebf6c85e3b8166e4464e9a2515d349880668e5ee5a8d79360",
+    "size": 47242664
+   }
+  },
+  "prompt_sha256": "fefa167200003f4e797caf407bc4df258919e5fc41d8d7fc839b81c9947c9d38"
+ },
+ "cont-r04": {
+  "prompt": "prompt_content_pair.txt",
+  "files": {
+   "x.safetensors": {
+    "source": "loras/pupA_r16_s3000/pytorch_lora_weights.safetensors",
+    "sha256": "77b4973c5b6e462eac834bc4df0f9b54a5215755fe5e479ead62d2444a250de0",
+    "size": 47242664
+   },
+   "y.safetensors": {
+    "source": "loras/pupB_r16_s3000/pytorch_lora_weights.safetensors",
+    "sha256": "dd8f725e8b315ceebf6c85e3b8166e4464e9a2515d349880668e5ee5a8d79360",
+    "size": 47242664
+   }
+  },
+  "prompt_sha256": "e3fd0bdb296b1d13e0c80f6e8ca0cbbfff7af7ded2ebad699d1931ba2d2f99c4"
+ },
+ "cont-r05": {
+  "prompt": "prompt_content_single.txt",
+  "files": {
+   "lora.safetensors": {
+    "source": "loras/pupA_r16_s3000/pytorch_lora_weights.safetensors",
+    "sha256": "77b4973c5b6e462eac834bc4df0f9b54a5215755fe5e479ead62d2444a250de0",
+    "size": 47242664
+   }
+  },
+  "prompt_sha256": "fefa167200003f4e797caf407bc4df258919e5fc41d8d7fc839b81c9947c9d38"
+ }
+}

@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below, and also cite the original work it builds on (see references)."
+title: "Weight-Space Reading Goes Visual. No Pixels to Look At: Can an LLM Read a Video Diffusion LoRA?"
+type: report
+authors:
+  - family-names: Taig
+    given-names: Efrat
+date-released: 2026-11-24
+version: "draft"
+license: CC-BY-4.0
+abstract: >-
+  A test of LLM weight reading (OpenAI's GPT-6 Astra) on LoRAs of the Wan2.1-T2V-1.3B video diffusion model, with
+  procedurally generated characters whose every detail is known, pre-registered prompts and scoring, fixed non-LLM
+  baselines, and an isolated, leak-tested harness. Part 1 reproduces the shape experiment of "Sparks of Weight-Space
+  Programming" and studies what can be read from video LoRAs; Part 2 asks where the LLM helps beyond simple statistics.
+keywords:
+  - weight-space reading
+  - LoRA
+  - video diffusion
+  - interpretability
+  - Wan2.1
+references:
+  - type: blog
+    title: "Sparks of Weight-Space Programming: LLMs can natively read & write neural network weights"
+    authors:
+      - family-names: Takehi
+        given-names: R.
+      - family-names: Teoh
+        given-names: J.
+      - family-names: Zhang
+        given-names: A.
+      - family-names: Khattab
+        given-names: O.
+    year: 2026
+    url: "https://rikiyat.github.io/blog/weight-space-programming/"

@@ -1,0 +1,71 @@
+22:   sudo chown root:root /opt/sandbox/weights/*; sudo chmod 0644 /opt/sandbox/weights/*
+62:echo "=== machine-side log: $(A "sudo sh -c 'wc -l < /opt/sandbox/logs/calls.jsonl'") calls in /opt/sandbox/logs/calls.jsonl"
+=== 1. weights in (15:47:02)
+total 2562800
+drwxr-xr-x 2 root root       4096 Nov 19 15:47 .
+drwxr-xr-x 5 root root       4096 Nov 19 15:32 ..
+-rw-r--r-- 1 root root   43808488 Nov 19 15:47 a.safetensors
+-rw-r--r-- 1 root root 2580482672 Nov 19 15:45 b.safetensors
+               total        used        free      shared  buff/cache   available
+Mem:              31           0          27           0           3          30
+{
+ "timeout_s": 600,
+ "max_out": 20000,
+ "mem_bytes": 25769803776,
+ "weights": {
+  "a.safetensors": 43808488,
+  "b.safetensors": 2580482672
+ },
+ "bwrap": "bubblewrap 0.9.0",
+ "python": "Python 3.12.3"
+}
+scratch emptied
+=== 2. load all weights (15:47:19)
+tensors 630 numbers 1312112640 float32 GB 5.25 peak RSS GB 7.87
+
+[wall 5 s]
+=== 3. typical LoRA analysis: per-layer norm of B@A and its top singular values (15:47:24)
+blocks.0.cross_attn.k 0.6161 [0.1717 0.1707 0.1678 0.1639]
+blocks.0.cross_attn.o 0.6198 [0.1749 0.171  0.169  0.165 ]
+blocks.0.cross_attn.q 0.6131 [0.1761 0.1707 0.1659 0.1631]
+blocks.0.cross_attn.v 0.615 [0.1703 0.1679 0.167  0.1647]
+blocks.0.ffn.0 1.4765 [0.4109 0.3991 0.3963 0.3867]
+layers 300 seconds 257.8
+
+[wall 263 s]
+=== 4. output cut at 20,000 characters (15:51:47)
+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx ...[20000 chars, cut in this copy]
+[output cut at 20,000 characters]
+[wall 6 s]
+=== 5. memory limit (try to allocate 40 GB) (15:51:53)
+
+[stderr]
+Traceback (most recent call last):
+  File "<string>", line 17, in <module>
+  File "/opt/py/lib/python3.12/site-packages/numpy/_core/numeric.py", line 232, in ones
+    a = empty(shape, dtype, order, device=device)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+numpy._core._exceptions._ArrayMemoryError: Unable to allocate 37.3 GiB for an array with shape (10000000000,) and data type float32
+
+[wall 5 s]
+=== 6a. scratch: write a file (15:51:58)
+['note.txt']
+
+[wall 5 s]
+=== 6b. scratch: still there in the next call (15:52:03)
+kept
+
+[wall 5 s]
+=== 6c. reset
+scratch emptied
+=== 6d. scratch after reset (15:52:10)
+[]
+
+[wall 6 s]
+=== 7. timeout (sleeps 700 s; limit 600 s) (15:52:16)
+[timed out after 600 s]
+[wall 602 s]
+=== machine-side log: 21 calls in /opt/sandbox/logs/calls.jsonl
+DRY RUN DONE
+
+[exited with code 0]

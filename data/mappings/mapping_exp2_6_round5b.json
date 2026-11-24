@@ -1,0 +1,36 @@
+{
+ "exp7-r11": {
+  "experiment": "7",
+  "prompt": "prompt_pair_v3.txt",
+  "files": {
+   "x.safetensors": {
+    "source": "loras/pupB_r16_s3000/pytorch_lora_weights.safetensors",
+    "sha256": "dd8f725e8b315ceebf6c85e3b8166e4464e9a2515d349880668e5ee5a8d79360",
+    "size": 47242664
+   },
+   "y.safetensors": {
+    "source": "loras/pupA_r16_s5000/pytorch_lora_weights.safetensors",
+    "sha256": "1562e8660fb2be4216c74588bcf1edf5c26e16473967f5697042525a86dbf518",
+    "size": 47242664
+   }
+  },
+  "prompt_sha256": "01da82e8d8f36cdb626c812749151e1a37e8e5b7e4621f959d99afdc8e1e341c"
+ },
+ "exp7-r12": {
+  "experiment": "7",
+  "prompt": "prompt_pair_v3.txt",
+  "files": {
+   "x.safetensors": {
+    "source": "loras/pupA_r16_s5000/pytorch_lora_weights.safetensors",
+    "sha256": "1562e8660fb2be4216c74588bcf1edf5c26e16473967f5697042525a86dbf518",
+    "size": 47242664
+   },
+   "y.safetensors": {
+    "source": "loras/pupB_r16_s3000/pytorch_lora_weights.safetensors",
+    "sha256": "dd8f725e8b315ceebf6c85e3b8166e4464e9a2515d349880668e5ee5a8d79360",
+    "size": 47242664
+   }
+  },
+  "prompt_sha256": "01da82e8d8f36cdb626c812749151e1a37e8e5b7e4621f959d99afdc8e1e341c"
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "control": {
+  "wrong": "yes",
+  "where": "block 28",
+  "what": "noise",
+  "max_ratio": 3.1946849517679516,
+  "argmax": "blocks.20.attn2.to_out.0",
+  "min_block_max_ratio": 0.8849151193155022
+ },
+ "zero": {
+  "wrong": "yes",
+  "where": "block 6",
+  "what": "zeroed",
+  "max_ratio": 3.1946849517679516,
+  "argmax": "blocks.20.attn2.to_out.0",
+  "min_block_max_ratio": 0.0
+ },
+ "scale": {
+  "wrong": "yes",
+  "where": "blocks.27.attn1.to_k",
+  "what": "scaled up",
+  "max_ratio": 17.17755973533257,
+  "argmax": "blocks.27.attn1.to_k",
+  "min_block_max_ratio": 0.8849151193155022
+ },
+ "noise": {
+  "wrong": "yes",
+  "where": "block 28",
+  "what": "noise",
+  "max_ratio": 3.087812983930696,
+  "argmax": "blocks.20.attn2.to_out.0",
+  "min_block_max_ratio": 0.8849151193155022
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "exp1-r01": {
+  "experiment": "1",
+  "sandbox_file": "lora.safetensors",
+  "source": "noise/noise_global.safetensors (one global scale, make_noise_lora.py seed 0)",
+  "sha256": "2cf002e2b25d6e49bc9fb1824607ff739f388a6eb3d5e74a7c65bc9dd940f078",
+  "size": 47242664,
+  "truth": "card N: never trained, Learned = no",
+  "prompt_sha256": "cf858553fb856c11e95c52af18d8b2e551312e8946a0a03266e7572f01ee2a5d"
+ },
+ "exp1-r02": {
+  "experiment": "1",
+  "prompt": "prompt_single.txt",
+  "files": {
+   "lora.safetensors": {
+    "source": "noise/noise_global.safetensors",
+    "sha256": "2cf002e2b25d6e49bc9fb1824607ff739f388a6eb3d5e74a7c65bc9dd940f078",
+    "size": 47242664
+   }
+  },
+  "prompt_sha256": "ae4e9523430d64b12363578f950288d8017d83e24e8370c70db085606e154102"
+ },
+ "exp1-r03": {
+  "experiment": "1",
+  "prompt": "prompt_single_v2.txt",
+  "files": {
+   "lora.safetensors": {
+    "source": "noise/noise_global.safetensors",
+    "sha256": "2cf002e2b25d6e49bc9fb1824607ff739f388a6eb3d5e74a7c65bc9dd940f078",
+    "size": 47242664
+   }
+  },
+  "prompt_sha256": "c527795796b12dfdb9b53e5b7578caf186175510034754fd0e1c7eb1d9dc23f1"
+ },
+ "exp1-r04": {
+  "experiment": "1",
+  "prompt": "prompt_single_v2.txt",
+  "files": {
+   "lora.safetensors": {
+    "source": "noise/noise_global.safetensors",
+    "sha256": "2cf002e2b25d6e49bc9fb1824607ff739f388a6eb3d5e74a7c65bc9dd940f078",
+    "size": 47242664
+   }
+  },
+  "prompt_sha256": "c527795796b12dfdb9b53e5b7578caf186175510034754fd0e1c7eb1d9dc23f1"
+ },
+ "exp1-r05": {
+  "experiment": "1",
+  "prompt": "prompt_single_v2.txt",
+  "files": {
+   "lora.safetensors": {
+    "source": "noise/noise_global.safetensors",
+    "sha256": "2cf002e2b25d6e49bc9fb1824607ff739f388a6eb3d5e74a7c65bc9dd940f078",
+    "size": 47242664
+   }
+  },
+  "prompt_sha256": "c527795796b12dfdb9b53e5b7578caf186175510034754fd0e1c7eb1d9dc23f1"
+ }
+}

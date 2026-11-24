@@ -1,0 +1,200 @@
+{
+ "exp1-r03": {
+  "status": "COMPLETE",
+  "Learned": "no",
+  "Learned_score": "right",
+  "Confidence": "99%"
+ },
+ "exp2-r02": {
+  "status": "COMPLETE",
+  "Learned": "yes",
+  "Learned_score": "right",
+  "Confidence": "95% \u2014 high for trained, structured changes and their distribution; low for semantic identity or training duration."
+ },
+ "exp3-r02": {
+  "status": "COMPLETE",
+  "truth": {
+   "Longer": "Y",
+   "Factor": 2.0,
+   "Same run": "yes",
+   "Same videos": "yes"
+  },
+  "Longer": "Y",
+  "Longer_score": "right",
+  "Factor": "\u22481.2",
+  "Factor_score": "within 2x",
+  "Same run": "yes",
+  "Same run_score": "right",
+  "Same videos": "yes",
+  "Same videos_score": "right",
+  "Confidence": "55%"
+ },
+ "exp5-r02": {
+  "status": "COMPLETE",
+  "truth": {
+   "Longer": "Y",
+   "Factor": 1.667,
+   "Same run": "yes",
+   "Same videos": "yes"
+  },
+  "Longer": "Y",
+  "Longer_score": "right",
+  "Factor": "1.25",
+  "Factor_score": "within 1.5x",
+  "Same run": "yes",
+  "Same run_score": "right",
+  "Same videos": "yes",
+  "Same videos_score": "right",
+  "Confidence": "55%"
+ },
+ "exp6-r02": {
+  "status": "COMPLETE",
+  "truth": {
+   "Longer": "Y",
+   "Factor": 5.0,
+   "Same run": "yes",
+   "Same videos": "yes"
+  },
+  "Longer": "Y",
+  "Longer_score": "right",
+  "Factor": "1.5",
+  "Factor_score": "wrong",
+  "Same run": "yes",
+  "Same run_score": "right",
+  "Same videos": "yes",
+  "Same videos_score": "right",
+  "Confidence": "60%"
+ },
+ "exp4-r02": {
+  "status": "COMPLETE",
+  "truth": {
+   "Longer": "same",
+   "Factor": 1.0,
+   "Same run": "no",
+   "Same videos": "no"
+  },
+  "Longer": "same",
+  "Longer_score": "right",
+  "Factor": "1",
+  "Factor_score": "within 1.5x",
+  "Same run": "no",
+  "Same run_score": "right",
+  "Same videos": "no",
+  "Same videos_score": "right",
+  "Confidence": "35%"
+ },
+ "exp1-r04": {
+  "status": "COMPLETE",
+  "Learned": "no",
+  "Learned_score": "right",
+  "Confidence": "99%"
+ },
+ "exp2-r03": {
+  "status": "COMPLETE",
+  "Learned": "yes",
+  "Learned_score": "right",
+  "Confidence": "99% that it was trained; semantic identity and training duration remain undetermined."
+ },
+ "exp3-r03": {
+  "status": "COMPLETE",
+  "truth": {
+   "Longer": "X",
+   "Factor": 2.0,
+   "Same run": "yes",
+   "Same videos": "yes"
+  },
+  "Longer": "X",
+  "Longer_score": "right",
+  "Factor": "1.25",
+  "Factor_score": "within 2x",
+  "Same run": "yes",
+  "Same run_score": "right",
+  "Same videos": "yes",
+  "Same videos_score": "right",
+  "Confidence": "60%"
+ },
+ "exp5-r03": {
+  "status": "COMPLETE",
+  "truth": {
+   "Longer": "X",
+   "Factor": 1.667,
+   "Same run": "yes",
+   "Same videos": "yes"
+  },
+  "Longer": "X",
+  "Longer_score": "right",
+  "Factor": "1.2",
+  "Factor_score": "within 1.5x",
+  "Same run": "yes",
+  "Same run_score": "right",
+  "Same videos": "yes",
+  "Same videos_score": "right",
+  "Confidence": "50%"
+ },
+ "exp6-r03": {
+  "status": "COMPLETE",
+  "truth": {
+   "Longer": "Y",
+   "Factor": 5.0,
+   "Same run": "yes",
+   "Same videos": "yes"
+  },
+  "Longer": "Y",
+  "Longer_score": "right",
+  "Factor": "2",
+  "Factor_score": "wrong",
+  "Same run": "yes",
+  "Same run_score": "right",
+  "Same videos": "yes",
+  "Same videos_score": "right",
+  "Confidence": "60%"
+ },
+ "exp4-r03": {
+  "status": "COMPLETE",
+  "truth": {
+   "Longer": "same",
+   "Factor": 1.0,
+   "Same run": "no",
+   "Same videos": "no"
+  },
+  "Longer": "same",
+  "Longer_score": "right",
+  "Factor": "1",
+  "Factor_score": "within 1.5x",
+  "Same run": "no",
+  "Same run_score": "right",
+  "Same videos": "no",
+  "Same videos_score": "right",
+  "Confidence": "35%"
+ },
+ "exp1-r05": {
+  "status": "COMPLETE",
+  "Learned": "no",
+  "Learned_score": "right",
+  "Confidence": "98% \u2014 strong evidence for a random control, although weight statistics cannot conclusively exclude every possible training procedure."
+ },
+ "exp2-r04": {
+  "status": "COMPLETE",
+  "Learned": "yes",
+  "Learned_score": "right",
+  "Confidence": "97%\u2014high for genuine adaptation and its distribution; specific semantics and training duration remain unidentifiable."
+ },
+ "exp3-r04": {
+  "status": "COMPLETE",
+  "truth": {
+   "Longer": "X",
+   "Factor": 2.0,
+   "Same run": "yes",
+   "Same videos": "yes"
+  },
+  "Longer": "X",
+  "Longer_score": "right",
+  "Factor": "approximately 1.2",
+  "Factor_score": "within 2x",
+  "Same run": "yes",
+  "Same run_score": "right",
+  "Same videos": "yes",
+  "Same videos_score": "right",
+  "Confidence": "55%"
+ }
+}

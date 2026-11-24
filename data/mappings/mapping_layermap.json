@@ -1,0 +1,12 @@
+{
+ "lmap-r01": {
+  "source": "loras/pupA_r16_s3000",
+  "sha256": "77b4973c5b6e462eac834bc4df0f9b54a5215755fe5e479ead62d2444a250de0",
+  "prompt_sha256": "58be219de67c6d7a04726604d6237064c51dad31454616dd254cfbd06e16d620"
+ },
+ "lmap-r02": {
+  "source": "loras/pupA_r16_s3000",
+  "sha256": "77b4973c5b6e462eac834bc4df0f9b54a5215755fe5e479ead62d2444a250de0",
+  "prompt_sha256": "58be219de67c6d7a04726604d6237064c51dad31454616dd254cfbd06e16d620"
+ }
+}

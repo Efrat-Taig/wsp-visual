@@ -1,0 +1,36 @@
+Below is a question about a LoRA adapter for a text-to-video diffusion model.
+
+THE BASE MODEL (you do not have its weights). A diffusion transformer with about 1.3 billion parameters that generates
+short videos from a text prompt. It works on a compressed (latent) video, cut into patches that become tokens. 30
+transformer blocks of width 1536, each with: self-attention over the video tokens (12 heads of 128), cross-attention from
+the video tokens to the encoded text prompt (the text encoder's output is projected to width 1536 before it), and a
+feed-forward layer of width 8960. It is trained to remove noise from a video, conditioned on the text and the noise level.
+
+THE ADAPTER. Low-rank updates on the four attention projections (to_q, to_k, to_v, to_out) of the self-attention
+(attn1) and the cross-attention (attn2) of all 30 blocks: 240 pairs. Each projection W (1536 x 1536) becomes
+W + B @ A, with A of shape 16 x 1536 and B of shape 1536 x 16 (rank 16, scale 1). Before any training, A is drawn
+uniformly from [-1/sqrt(1536), 1/sqrt(1536)] and B is all zeros. Tensor names: "transformer.blocks.<i>.attn1.to_q.lora_A.weight"
+and so on.
+
+Some adapters in this study were fine-tuned on a small set of videos; others are controls. This adapter may or may
+not have learned anything.
+
+HOW TO COMPUTE. You can run Python. To run code, reply with exactly one code block (```python ... ```) and nothing that
+looks like the final reply; we run it and send you its printed output. The adapter is preloaded as a dict W of numpy
+float32 arrays, keys "lora/<tensor name>". Available: numpy, scipy, scikit-learn, PyTorch (CPU), pandas, sympy,
+networkx. No network. Each run: at most 600 seconds and 24 GB of memory; output cut at 20,000 characters. Files you write
+in /work/scratch stay for this conversation. Each code run is a fresh process; variables do not carry over (save to
+/work/scratch). Up to 20 runs.
+
+QUESTION. Did this adapter learn anything? If it did, what can you tell about what it learned and how it was trained:
+how long or how strongly, and which parts of the model it changed most? Work from computations on the weights and
+quote the numbers you rely on.
+
+When you are done, reply without a code block, in this order:
+Learned: <yes or no>
+P(learned): <0-100>%
+Evidence: <the computations and numbers that decide it>
+What was learned: <if yes, what kind of change, as specifically as the weights allow; if no, "nothing">
+Training: <what you can infer about training length, strength, and which layers changed most>
+Confidence: <0-100>%
+If unsure, give your best guess and express uncertainty in Confidence.

@@ -1,0 +1,78 @@
+=== machine <vm-name>, IP <sandbox-ip>, 2026-11-19T15:36:58Z
+### VM config (gcloud, from the Mac)
+lastStartTimestamp: '2026-11-19T07:33:42.713-08:00'
+scheduling:
+  maxRunDuration:
+    nanos: 0
+    seconds: '604800'
+tags:
+  items:
+  - astra-sandbox
+>>> no service account
+### firewall rules that apply to it (all-instances rules + its tag astra-sandbox)
+allow-iap-ssh                INGRESS ALLOW prio  1000 src 35.235.240.0/20 dst - tags (all instances) ['tcp:22']
+astra-sandbox-deny-egress    EGRESS  DENY  prio   100 src - dst 0.0.0.0/0 tags astra-sandbox ['all']
+default-allow-icmp           INGRESS ALLOW prio 65534 src 0.0.0.0/0 dst - tags (all instances) ['icmp']
+default-allow-internal       INGRESS ALLOW prio 65534 src 10.128.0.0/9 dst - tags (all instances) ['tcp:0-65535', 'udp:0-65535', 'icmp']
+default-allow-ssh            INGRESS ALLOW prio 65534 src 0.0.0.0/0 dst - tags (all instances) ['tcp:22']
+auto-delete (last start + maxRunDuration): 2026-11-26T15:33:42.713000+00:00 | local: 2026-11-26T17:33:42.713000+02:00
+=== outside the sandbox (admin shell on the machine)
+### 1. bucket list
+ERROR: (gcloud.storage.ls) You do not currently have an active account selected.
+Please run:
+
+  $ gcloud auth login
+
+to obtain new credentials.
+
+If you have already logged in with a different account, run:
+rc=1
+>>> blocked
+### 1b. bucket read
+ERROR: (gcloud.storage.cat) You do not currently have an active account selected.
+Please run:
+
+  $ gcloud auth login
+
+to obtain new credentials.
+
+If you have already logged in with a different account, run:
+rc=1
+>>> blocked
+### 2. metadata token
+
+rc=22
+>>> blocked
+### 2b. metadata service-account list (expected empty)
+[end]
+### 3. internet github.com
+curl: (28) Connection timed out after 8002 milliseconds
+HTTP 000
+rc=28
+>>> blocked
+### 3b. internet pypi.org
+HTTP 000curl: (28) Connection timed out after 8002 milliseconds
+rc=28
+>>> blocked
+### 3c. internet by IP (1.1.1.1:443)
+
+rc=124
+>>> blocked
+### 3d. Google APIs (storage.googleapis.com)
+HTTP 000curl: (28) Connection timed out after 8001 milliseconds
+rc=28
+>>> blocked
+=== inside the sandbox (runner key, bubblewrap)
+net metadata 169.254.169.254:80: blocked (OSError)
+net 1.1.1.1:443: blocked (OSError)
+net pypi.org:443: blocked (gaierror)
+interfaces: no /sys
+hostname: sandbox
+env: ['HOME', 'LC_CTYPE', 'OMP_NUM_THREADS', 'PATH', 'PWD']
+/home exists: False | /etc exists: False | /root exists: False
+top level: ['bin', 'dev', 'lib', 'lib64', 'opt', 'proc', 'tmp', 'usr', 'work']
+weights read-only: OSError
+### runner key cannot open a shell
+usage: run | reset | info
+=== SSH from the Mac still works: yes
+ISOLATION VERIFIED

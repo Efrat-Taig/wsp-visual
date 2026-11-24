@@ -1,0 +1,20 @@
+diff --git a/finetrainers/processors/t5.py b/finetrainers/processors/t5.py
+index 006aed2..28dafb9 100644
+--- a/finetrainers/processors/t5.py
++++ b/finetrainers/processors/t5.py
+@@ -73,11 +73,12 @@ class T5Processor(ProcessorMixin):
+         prompt_attention_mask = text_inputs.attention_mask
+         prompt_attention_mask = prompt_attention_mask.bool().to(device)
+ 
+-        te_mask = None
+-        if self.use_attention_mask:
+-            te_mask = prompt_attention_mask
++        # PATCH (puppy-dataset): match diffusers WanPipeline / original Wan text conditioning. The encoder gets the attention mask and the
++        # padded positions are set to zero. Without this the model is trained on conditioning that inference never produces.
++        te_mask = prompt_attention_mask
+ 
+         prompt_embeds = text_encoder(text_input_ids.to(device), te_mask)[0]
++        prompt_embeds = prompt_embeds * prompt_attention_mask.unsqueeze(-1).to(prompt_embeds.dtype)
+         prompt_embeds = prompt_embeds.to(dtype=dtype, device=device)
+         prompt_attention_mask = prompt_attention_mask.view(batch_size, -1)
+ 

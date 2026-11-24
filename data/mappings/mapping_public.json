@@ -1,0 +1,16 @@
+{
+ "pub-r01": {
+  "source": "motimalu/wan-flat-color-1.3b-v2@54b6ea70 wan_flat_color_1.3b_v2.safetensors",
+  "raw_sha256": "a95bbbfb764802492702abe98d4841415517708477520cdfacf6a2d81a87357d",
+  "lora_sha256": "6c33eb491e59f58383170092e2273cf6fe8ed60ed748259bf6e1c5b03e394abb",
+  "size": 175052816,
+  "prompt_sha256": "8a9997973a6e9a8981208959d0a7436f4e69499318a26881b427d1b940b746b7"
+ },
+ "pub-r02": {
+  "source": "motimalu/wan-flat-color-1.3b-v2@54b6ea70 wan_flat_color_1.3b_v2.safetensors",
+  "raw_sha256": "a95bbbfb764802492702abe98d4841415517708477520cdfacf6a2d81a87357d",
+  "lora_sha256": "6c33eb491e59f58383170092e2273cf6fe8ed60ed748259bf6e1c5b03e394abb",
+  "size": 175052816,
+  "prompt_sha256": "8a9997973a6e9a8981208959d0a7436f4e69499318a26881b427d1b940b746b7"
+ }
+}

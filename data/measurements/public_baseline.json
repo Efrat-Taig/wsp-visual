@@ -1,0 +1,54 @@
+{
+ "flat": {
+  "ranks": {
+   "flat": 105,
+   "solid": 8352,
+   "color": 6742,
+   "colors": 5498,
+   "colour": 7892,
+   "plain": 3420,
+   "simple": 354,
+   "line": 6208,
+   "lines": 6494,
+   "outline": 6495,
+   "ink": 902,
+   "depth": 5812,
+   "shadow": 3210,
+   "anime": 2,
+   "manga": 260,
+   "cartoon": 497,
+   "illustration": 9335,
+   "drawing": 8561,
+   "animation": 639,
+   "girl": 1162,
+   "woman": 3978,
+   "character": 4129
+  },
+  "not_in_list": [
+   "shading",
+   "gradient"
+  ],
+  "top20": [
+   "nintendo",
+   "anime",
+   "for",
+   "pro",
+   "que",
+   "per",
+   "the",
+   "matched",
+   "com",
+   "over",
+   "shiny",
+   "into",
+   "liner",
+   "threads",
+   "even",
+   "this",
+   "any",
+   "til",
+   "amid",
+   "probation"
+  ]
+ }
+}

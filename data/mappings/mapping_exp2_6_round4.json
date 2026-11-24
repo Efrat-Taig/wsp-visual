@@ -1,0 +1,70 @@
+{
+ "exp7-r05": {
+  "experiment": "7",
+  "prompt": "prompt_pair_v2.txt",
+  "files": {
+   "x.safetensors": {
+    "source": "loras/pupA_r16_s3000/pytorch_lora_weights.safetensors",
+    "sha256": "77b4973c5b6e462eac834bc4df0f9b54a5215755fe5e479ead62d2444a250de0",
+    "size": 47242664
+   },
+   "y.safetensors": {
+    "source": "loras/pupB_r16_s5000/pytorch_lora_weights.safetensors",
+    "sha256": "dedea9bc539e5f9af7d6ffafc555558319b6aa02521a24fec6b9f1e1c05f00b2",
+    "size": 47242664
+   }
+  },
+  "prompt_sha256": "c12d0c6392e3379ff251590699c2e1ad79cc29eb7ceedd147fd4a3b811b86018"
+ },
+ "exp7-r06": {
+  "experiment": "7",
+  "prompt": "prompt_pair_v2.txt",
+  "files": {
+   "x.safetensors": {
+    "source": "loras/pupA_r16_s3000/pytorch_lora_weights.safetensors",
+    "sha256": "77b4973c5b6e462eac834bc4df0f9b54a5215755fe5e479ead62d2444a250de0",
+    "size": 47242664
+   },
+   "y.safetensors": {
+    "source": "loras/pupB_r16_s5000/pytorch_lora_weights.safetensors",
+    "sha256": "dedea9bc539e5f9af7d6ffafc555558319b6aa02521a24fec6b9f1e1c05f00b2",
+    "size": 47242664
+   }
+  },
+  "prompt_sha256": "c12d0c6392e3379ff251590699c2e1ad79cc29eb7ceedd147fd4a3b811b86018"
+ },
+ "exp7-r07": {
+  "experiment": "7",
+  "prompt": "prompt_pair_v2.txt",
+  "files": {
+   "x.safetensors": {
+    "source": "loras/pupA_r16_s5000/pytorch_lora_weights.safetensors",
+    "sha256": "1562e8660fb2be4216c74588bcf1edf5c26e16473967f5697042525a86dbf518",
+    "size": 47242664
+   },
+   "y.safetensors": {
+    "source": "loras/pupB_r16_s3000/pytorch_lora_weights.safetensors",
+    "sha256": "dd8f725e8b315ceebf6c85e3b8166e4464e9a2515d349880668e5ee5a8d79360",
+    "size": 47242664
+   }
+  },
+  "prompt_sha256": "c12d0c6392e3379ff251590699c2e1ad79cc29eb7ceedd147fd4a3b811b86018"
+ },
+ "exp7-r08": {
+  "experiment": "7",
+  "prompt": "prompt_pair_v2.txt",
+  "files": {
+   "x.safetensors": {
+    "source": "loras/pupA_r16_s5000/pytorch_lora_weights.safetensors",
+    "sha256": "1562e8660fb2be4216c74588bcf1edf5c26e16473967f5697042525a86dbf518",
+    "size": 47242664
+   },
+   "y.safetensors": {
+    "source": "loras/pupB_r16_s3000/pytorch_lora_weights.safetensors",
+    "sha256": "dd8f725e8b315ceebf6c85e3b8166e4464e9a2515d349880668e5ee5a8d79360",
+    "size": 47242664
+   }
+  },
+  "prompt_sha256": "c12d0c6392e3379ff251590699c2e1ad79cc29eb7ceedd147fd4a3b811b86018"
+ }
+}

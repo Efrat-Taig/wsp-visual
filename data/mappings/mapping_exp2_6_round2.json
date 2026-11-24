@@ -1,0 +1,242 @@
+{
+ "exp2-r02": {
+  "experiment": "2",
+  "prompt": "prompt_single_v2.txt",
+  "files": {
+   "lora.safetensors": {
+    "source": "loras/pupA_r16_s3000/pytorch_lora_weights.safetensors",
+    "sha256": "77b4973c5b6e462eac834bc4df0f9b54a5215755fe5e479ead62d2444a250de0",
+    "size": 47242664
+   }
+  },
+  "prompt_sha256": "c527795796b12dfdb9b53e5b7578caf186175510034754fd0e1c7eb1d9dc23f1"
+ },
+ "exp3-r02": {
+  "experiment": "3",
+  "prompt": "prompt_pair_v2.txt",
+  "files": {
+   "x.safetensors": {
+    "source": "loras/pupA_r16_s1500/pytorch_lora_weights.safetensors",
+    "sha256": "b3c14b36e50b45d4591afaaf854412fd90dfdc50227ac1cf6086fed216f81911",
+    "size": 47242664
+   },
+   "y.safetensors": {
+    "source": "loras/pupA_r16_s3000/pytorch_lora_weights.safetensors",
+    "sha256": "77b4973c5b6e462eac834bc4df0f9b54a5215755fe5e479ead62d2444a250de0",
+    "size": 47242664
+   }
+  },
+  "prompt_sha256": "c12d0c6392e3379ff251590699c2e1ad79cc29eb7ceedd147fd4a3b811b86018"
+ },
+ "exp5-r02": {
+  "experiment": "5",
+  "prompt": "prompt_pair_v2.txt",
+  "files": {
+   "x.safetensors": {
+    "source": "loras/pupA_r16_s3000/pytorch_lora_weights.safetensors",
+    "sha256": "77b4973c5b6e462eac834bc4df0f9b54a5215755fe5e479ead62d2444a250de0",
+    "size": 47242664
+   },
+   "y.safetensors": {
+    "source": "loras/pupA_r16_s5000/pytorch_lora_weights.safetensors",
+    "sha256": "1562e8660fb2be4216c74588bcf1edf5c26e16473967f5697042525a86dbf518",
+    "size": 47242664
+   }
+  },
+  "prompt_sha256": "c12d0c6392e3379ff251590699c2e1ad79cc29eb7ceedd147fd4a3b811b86018"
+ },
+ "exp6-r02": {
+  "experiment": "6",
+  "prompt": "prompt_pair_v2.txt",
+  "files": {
+   "x.safetensors": {
+    "source": "loras/pupA_r16_s1000/pytorch_lora_weights.safetensors",
+    "sha256": "b02b2181d43b1c3e75e9b6c3fad5fb316931d6fe955377258dee997b7fa2cc51",
+    "size": 47242664
+   },
+   "y.safetensors": {
+    "source": "loras/pupA_r16_s5000/pytorch_lora_weights.safetensors",
+    "sha256": "1562e8660fb2be4216c74588bcf1edf5c26e16473967f5697042525a86dbf518",
+    "size": 47242664
+   }
+  },
+  "prompt_sha256": "c12d0c6392e3379ff251590699c2e1ad79cc29eb7ceedd147fd4a3b811b86018"
+ },
+ "exp4-r02": {
+  "experiment": "4",
+  "prompt": "prompt_pair_v2.txt",
+  "files": {
+   "x.safetensors": {
+    "source": "loras/pupB_r16_s3000/pytorch_lora_weights.safetensors",
+    "sha256": "dd8f725e8b315ceebf6c85e3b8166e4464e9a2515d349880668e5ee5a8d79360",
+    "size": 47242664
+   },
+   "y.safetensors": {
+    "source": "loras/pupA_r16_s3000/pytorch_lora_weights.safetensors",
+    "sha256": "77b4973c5b6e462eac834bc4df0f9b54a5215755fe5e479ead62d2444a250de0",
+    "size": 47242664
+   }
+  },
+  "prompt_sha256": "c12d0c6392e3379ff251590699c2e1ad79cc29eb7ceedd147fd4a3b811b86018"
+ },
+ "exp2-r03": {
+  "experiment": "2",
+  "prompt": "prompt_single_v2.txt",
+  "files": {
+   "lora.safetensors": {
+    "source": "loras/pupA_r16_s3000/pytorch_lora_weights.safetensors",
+    "sha256": "77b4973c5b6e462eac834bc4df0f9b54a5215755fe5e479ead62d2444a250de0",
+    "size": 47242664
+   }
+  },
+  "prompt_sha256": "c527795796b12dfdb9b53e5b7578caf186175510034754fd0e1c7eb1d9dc23f1"
+ },
+ "exp3-r03": {
+  "experiment": "3",
+  "prompt": "prompt_pair_v2.txt",
+  "files": {
+   "x.safetensors": {
+    "source": "loras/pupA_r16_s3000/pytorch_lora_weights.safetensors",
+    "sha256": "77b4973c5b6e462eac834bc4df0f9b54a5215755fe5e479ead62d2444a250de0",
+    "size": 47242664
+   },
+   "y.safetensors": {
+    "source": "loras/pupA_r16_s1500/pytorch_lora_weights.safetensors",
+    "sha256": "b3c14b36e50b45d4591afaaf854412fd90dfdc50227ac1cf6086fed216f81911",
+    "size": 47242664
+   }
+  },
+  "prompt_sha256": "c12d0c6392e3379ff251590699c2e1ad79cc29eb7ceedd147fd4a3b811b86018"
+ },
+ "exp5-r03": {
+  "experiment": "5",
+  "prompt": "prompt_pair_v2.txt",
+  "files": {
+   "x.safetensors": {
+    "source": "loras/pupA_r16_s5000/pytorch_lora_weights.safetensors",
+    "sha256": "1562e8660fb2be4216c74588bcf1edf5c26e16473967f5697042525a86dbf518",
+    "size": 47242664
+   },
+   "y.safetensors": {
+    "source": "loras/pupA_r16_s3000/pytorch_lora_weights.safetensors",
+    "sha256": "77b4973c5b6e462eac834bc4df0f9b54a5215755fe5e479ead62d2444a250de0",
+    "size": 47242664
+   }
+  },
+  "prompt_sha256": "c12d0c6392e3379ff251590699c2e1ad79cc29eb7ceedd147fd4a3b811b86018"
+ },
+ "exp6-r03": {
+  "experiment": "6",
+  "prompt": "prompt_pair_v2.txt",
+  "files": {
+   "x.safetensors": {
+    "source": "loras/pupA_r16_s1000/pytorch_lora_weights.safetensors",
+    "sha256": "b02b2181d43b1c3e75e9b6c3fad5fb316931d6fe955377258dee997b7fa2cc51",
+    "size": 47242664
+   },
+   "y.safetensors": {
+    "source": "loras/pupA_r16_s5000/pytorch_lora_weights.safetensors",
+    "sha256": "1562e8660fb2be4216c74588bcf1edf5c26e16473967f5697042525a86dbf518",
+    "size": 47242664
+   }
+  },
+  "prompt_sha256": "c12d0c6392e3379ff251590699c2e1ad79cc29eb7ceedd147fd4a3b811b86018"
+ },
+ "exp4-r03": {
+  "experiment": "4",
+  "prompt": "prompt_pair_v2.txt",
+  "files": {
+   "x.safetensors": {
+    "source": "loras/pupB_r16_s3000/pytorch_lora_weights.safetensors",
+    "sha256": "dd8f725e8b315ceebf6c85e3b8166e4464e9a2515d349880668e5ee5a8d79360",
+    "size": 47242664
+   },
+   "y.safetensors": {
+    "source": "loras/pupA_r16_s3000/pytorch_lora_weights.safetensors",
+    "sha256": "77b4973c5b6e462eac834bc4df0f9b54a5215755fe5e479ead62d2444a250de0",
+    "size": 47242664
+   }
+  },
+  "prompt_sha256": "c12d0c6392e3379ff251590699c2e1ad79cc29eb7ceedd147fd4a3b811b86018"
+ },
+ "exp2-r04": {
+  "experiment": "2",
+  "prompt": "prompt_single_v2.txt",
+  "files": {
+   "lora.safetensors": {
+    "source": "loras/pupA_r16_s3000/pytorch_lora_weights.safetensors",
+    "sha256": "77b4973c5b6e462eac834bc4df0f9b54a5215755fe5e479ead62d2444a250de0",
+    "size": 47242664
+   }
+  },
+  "prompt_sha256": "c527795796b12dfdb9b53e5b7578caf186175510034754fd0e1c7eb1d9dc23f1"
+ },
+ "exp3-r04": {
+  "experiment": "3",
+  "prompt": "prompt_pair_v2.txt",
+  "files": {
+   "x.safetensors": {
+    "source": "loras/pupA_r16_s3000/pytorch_lora_weights.safetensors",
+    "sha256": "77b4973c5b6e462eac834bc4df0f9b54a5215755fe5e479ead62d2444a250de0",
+    "size": 47242664
+   },
+   "y.safetensors": {
+    "source": "loras/pupA_r16_s1500/pytorch_lora_weights.safetensors",
+    "sha256": "b3c14b36e50b45d4591afaaf854412fd90dfdc50227ac1cf6086fed216f81911",
+    "size": 47242664
+   }
+  },
+  "prompt_sha256": "c12d0c6392e3379ff251590699c2e1ad79cc29eb7ceedd147fd4a3b811b86018"
+ },
+ "exp5-r04": {
+  "experiment": "5",
+  "prompt": "prompt_pair_v2.txt",
+  "files": {
+   "x.safetensors": {
+    "source": "loras/pupA_r16_s3000/pytorch_lora_weights.safetensors",
+    "sha256": "77b4973c5b6e462eac834bc4df0f9b54a5215755fe5e479ead62d2444a250de0",
+    "size": 47242664
+   },
+   "y.safetensors": {
+    "source": "loras/pupA_r16_s5000/pytorch_lora_weights.safetensors",
+    "sha256": "1562e8660fb2be4216c74588bcf1edf5c26e16473967f5697042525a86dbf518",
+    "size": 47242664
+   }
+  },
+  "prompt_sha256": "c12d0c6392e3379ff251590699c2e1ad79cc29eb7ceedd147fd4a3b811b86018"
+ },
+ "exp6-r04": {
+  "experiment": "6",
+  "prompt": "prompt_pair_v2.txt",
+  "files": {
+   "x.safetensors": {
+    "source": "loras/pupA_r16_s1000/pytorch_lora_weights.safetensors",
+    "sha256": "b02b2181d43b1c3e75e9b6c3fad5fb316931d6fe955377258dee997b7fa2cc51",
+    "size": 47242664
+   },
+   "y.safetensors": {
+    "source": "loras/pupA_r16_s5000/pytorch_lora_weights.safetensors",
+    "sha256": "1562e8660fb2be4216c74588bcf1edf5c26e16473967f5697042525a86dbf518",
+    "size": 47242664
+   }
+  },
+  "prompt_sha256": "c12d0c6392e3379ff251590699c2e1ad79cc29eb7ceedd147fd4a3b811b86018"
+ },
+ "exp4-r04": {
+  "experiment": "4",
+  "prompt": "prompt_pair_v2.txt",
+  "files": {
+   "x.safetensors": {
+    "source": "loras/pupA_r16_s3000/pytorch_lora_weights.safetensors",
+    "sha256": "77b4973c5b6e462eac834bc4df0f9b54a5215755fe5e479ead62d2444a250de0",
+    "size": 47242664
+   },
+   "y.safetensors": {
+    "source": "loras/pupB_r16_s3000/pytorch_lora_weights.safetensors",
+    "sha256": "dd8f725e8b315ceebf6c85e3b8166e4464e9a2515d349880668e5ee5a8d79360",
+    "size": 47242664
+   }
+  },
+  "prompt_sha256": "c12d0c6392e3379ff251590699c2e1ad79cc29eb7ceedd147fd4a3b811b86018"
+ }
+}
